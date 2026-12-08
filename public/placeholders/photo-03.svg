@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" fill="none">
+  <rect width="1400" height="900" fill="#171717"/>
+  <rect x="24" y="24" width="1352" height="852" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <circle cx="1310" cy="90" r="36" fill="#B7C4FF" fill-opacity="0.16"/>
+  <circle cx="1310" cy="90" r="8" fill="#B7C4FF"/>
+  <text x="48" y="68" fill="#B7C4FF" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">CINEMATOGRAPHY // 03</text>
+  <text x="48" y="816" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.8">Visual Frame 03</text>
+  <text x="48" y="850" fill="#FFFFFF" fill-opacity="0.6" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">Replace with full-resolution photograph</text>
+</svg>

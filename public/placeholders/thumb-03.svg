@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#F4F3EF"/>
+  <rect x="24" y="24" width="1232" height="672" stroke="#171717" stroke-opacity="0.14" stroke-width="1"/>
+  <circle cx="1190" cy="90" r="36" fill="#315CF5" fill-opacity="0.16"/>
+  <circle cx="1190" cy="90" r="8" fill="#315CF5"/>
+  <text x="48" y="68" fill="#315CF5" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">YOUTUBE THUMBNAIL // 03</text>
+  <text x="48" y="636" fill="#171717" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.8">16:9 Thumbnail Artwork 03</text>
+  <text x="48" y="670" fill="#171717" fill-opacity="0.6" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">Preserves exact 16:9 aspect ratio</text>
+</svg>

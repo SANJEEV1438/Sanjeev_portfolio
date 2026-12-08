@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#F4F3EF"/>
+  <rect x="44" y="44" width="1192" height="712" rx="22" fill="#FFFFFF" stroke="#E8E8E8" stroke-width="1.5"/>
+  <text x="84" y="102" fill="#315CF5" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="2">SMART CLASSROOM &amp; TIMETABLE SCHEDULER</text>
+  <text x="84" y="140" fill="#171717" font-family="system-ui, sans-serif" font-size="28" font-weight="700">Academic Allocation &amp; Faculty Matrix</text>
+
+  <!-- Weekly Timetable Grid -->
+  <rect x="84" y="182" width="1112" height="400" rx="16" fill="#F4F3EF" stroke="#E8E8E8"/>
+  <!-- Column headers -->
+  <text x="120" y="220" fill="#5E5E5E" font-family="system-ui, sans-serif" font-size="12" font-weight="700">MON</text>
+  <text x="330" y="220" fill="#5E5E5E" font-family="system-ui, sans-serif" font-size="12" font-weight="700">TUE</text>
+  <text x="540" y="220" fill="#5E5E5E" font-family="system-ui, sans-serif" font-size="12" font-weight="700">WED</text>
+  <text x="750" y="220" fill="#5E5E5E" font-family="system-ui, sans-serif" font-size="12" font-weight="700">THU</text>
+  <text x="960" y="220" fill="#5E5E5E" font-family="system-ui, sans-serif" font-size="12" font-weight="700">FRI</text>
+
+  <!-- Schedule Blocks -->
+  <rect x="116" y="246" width="186" height="92" rx="12" fill="#315CF5"/>
+  <text x="134" y="284" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">CS301 // Room A-12</text>
+  <text x="134" y="308" fill="#B7C4FF" font-family="system-ui, sans-serif" font-size="12">09:00 – 10:30</text>
+
+  <rect x="326" y="246" width="186" height="92" rx="12" fill="#FFFFFF" stroke="#E8E8E8"/>
+  <text x="344" y="284" fill="#171717" font-family="system-ui, sans-serif" font-size="14" font-weight="700">AI Lab // Block B</text>
+  <text x="344" y="308" fill="#5E5E5E" font-family="system-ui, sans-serif" font-size="12">Conflict-Free</text>
+
+  <rect x="536" y="246" width="186" height="92" rx="12" fill="#171717"/>
+  <text x="554" y="284" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Cybersec // Hall 2</text>
+  <text x="554" y="308" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="12">Faculty Assigned</text>
+
+  <rect x="746" y="246" width="186" height="92" rx="12" fill="#FFFFFF" stroke="#E8E8E8"/>
+  <text x="764" y="284" fill="#171717" font-family="system-ui, sans-serif" font-size="14" font-weight="700">DBMS // Room C-04</text>
+  <text x="764" y="308" fill="#5E5E5E" font-family="system-ui, sans-serif" font-size="12">11:00 – 12:30</text>
+
+  <rect x="956" y="246" width="186" height="92" rx="12" fill="#B7C4FF"/>
+  <text x="974" y="284" fill="#171717" font-family="system-ui, sans-serif" font-size="14" font-weight="700">SE Seminar</text>
+  <text x="974" y="308" fill="#171717" font-family="system-ui, sans-serif" font-size="12">Attendance Sync</text>
+
+  <!-- Row 2 -->
+  <rect x="116" y="364" width="396" height="92" rx="12" fill="#FFFFFF" stroke="#E8E8E8"/>
+  <text x="136" y="402" fill="#171717" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Full Stack Lab // Lab 03</text>
+  <text x="136" y="426" fill="#315CF5" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Automated Room Allocation Verified</text>
+
+  <rect x="536" y="364" width="606" height="92" rx="12" fill="#FFFFFF" stroke="#E8E8E8"/>
+  <text x="556" y="402" fill="#171717" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Faculty Workload &amp; Notification Engine</text>
+  <text x="556" y="426" fill="#5E5E5E" font-family="system-ui, sans-serif" font-size="12">Instant schedule updates &amp; attendance reporting</text>
+
+  <!-- Bottom Summary Cards -->
+  <rect x="84" y="606" width="352" height="106" rx="16" fill="#171717"/>
+  <text x="112" y="648" fill="#B7C4FF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">ATTENDANCE TRACKING</text>
+  <text x="112" y="678" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Session Logs &amp; Reports</text>
+
+  <rect x="464" y="606" width="352" height="106" rx="16" fill="#F4F3EF" stroke="#E8E8E8"/>
+  <text x="492" y="648" fill="#315CF5" font-family="system-ui, sans-serif" font-size="12" font-weight="700">FACULTY MANAGEMENT</text>
+  <text x="492" y="678" fill="#171717" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Availability &amp; Slot Balancing</text>
+
+  <rect x="844" y="606" width="352" height="106" rx="16" fill="#F4F3EF" stroke="#E8E8E8"/>
+  <text x="872" y="648" fill="#315CF5" font-family="system-ui, sans-serif" font-size="12" font-weight="700">NOTIFICATIONS</text>
+  <text x="872" y="678" fill="#171717" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Automated Timetable Alerts</text>
+</svg>

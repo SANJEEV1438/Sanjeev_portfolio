@@ -1,0 +1,283 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 8 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Length 5324 >>
+stream
+BT
+/F2 17 Tf
+1 0 0 1 205 748 Tm
+(SANJEEV SIVALINGAM) Tj
+/F2 10 Tf
+1 0 0 1 202 731 Tm
+(Full Stack Developer | Software Developer) Tj
+/F1 8.8 Tf
+1 0 0 1 120 716 Tm
+(Thanjavur, Tamil Nadu, India  |  +91 8778058523  |  sanjeevsivalingam1438@gmail.com) Tj
+/F1 8.8 Tf
+1 0 0 1 162 703 Tm
+(linkedin.com/in/sanjeev-sivalingam  |  github.com/SANJEEV1438  |  Portfolio) Tj
+/F2 10.5 Tf
+1 0 0 1 50 682 Tm
+(PROFESSIONAL SUMMARY) Tj
+ET
+0.75 w 50 678 m 562 678 l S
+BT
+/F1 9 Tf
+1 0 0 1 50 665 Tm
+(Computer Science and Engineering undergraduate focused on full-stack and software development, with practical) Tj
+/F1 9 Tf
+1 0 0 1 50 653 Tm
+(experience in frontend web application development and interface design. Familiar with Java, Python, JavaScript, React,) Tj
+/F1 9 Tf
+1 0 0 1 50 641 Tm
+(Spring Boot and MySQL, with project work spanning a deployed classroom scheduling application and an IoT-based) Tj
+/F1 9 Tf
+1 0 0 1 50 629 Tm
+(water-loss monitoring prototype. Interested in building reliable software solutions, applying core computer science) Tj
+/F1 9 Tf
+1 0 0 1 50 617 Tm
+(concepts and developing AI-integrated applications through continuous technical learning.) Tj
+/F2 10.5 Tf
+1 0 0 1 50 597 Tm
+(TECHNICAL SKILLS) Tj
+ET
+0.75 w 50 593 m 562 593 l S
+BT
+/F2 9 Tf
+1 0 0 1 50 580 Tm
+(Programming Languages: Java, Python, C, C++) Tj
+/F1 9 Tf
+1 0 0 1 50 567 Tm
+(Frontend Development: HTML5, CSS3, JavaScript, React, Responsive Web Design) Tj
+/F1 9 Tf
+1 0 0 1 50 554 Tm
+(Backend Development: Spring Boot, REST API Concepts) Tj
+/F1 9 Tf
+1 0 0 1 50 541 Tm
+(Database Management: MySQL, SQL, Relational Database Concepts) Tj
+/F1 9 Tf
+1 0 0 1 50 528 Tm
+(Computer Science Fundamentals: Object-Oriented Programming \(OOP\), Data Structures, DBMS) Tj
+/F1 9 Tf
+1 0 0 1 50 515 Tm
+(Development Tools: Git, GitHub, Visual Studio Code, Netlify, Vercel) Tj
+/F1 9 Tf
+1 0 0 1 50 502 Tm
+(Additional Technical Interests: Artificial Intelligence, Internet of Things \(IoT\), Machine Learning Concepts) Tj
+/F2 10.5 Tf
+1 0 0 1 50 482 Tm
+(INTERNSHIP EXPERIENCE) Tj
+ET
+0.75 w 50 478 m 562 478 l S
+BT
+/F2 9.5 Tf
+1 0 0 1 50 464 Tm
+(Web Development Design Intern - Neura Global                                One-month Summer Internship) Tj
+/F1 9 Tf
+1 0 0 1 58 451 Tm
+(- Selected for a one-month summer internship focused on web development design.) Tj
+/F1 9 Tf
+1 0 0 1 58 439 Tm
+(- Gained practical exposure to web design, frontend development workflows and application interfaces.) Tj
+/F2 9.5 Tf
+1 0 0 1 50 421 Tm
+(Summer Intern - Yale IT Skill Hub, Coimbatore                                                 June - July 2026) Tj
+/F1 9 Tf
+1 0 0 1 58 408 Tm
+(- Participated in an on-site summer internship programme, gaining technical learning and practical industry exposure.) Tj
+/F2 9.5 Tf
+1 0 0 1 50 390 Tm
+(National Internship Program - Pegasystems and SmartBridge                                         60 Hours) Tj
+/F1 9 Tf
+1 0 0 1 58 377 Tm
+(- Successfully completed a 60-hour industry-integrated internship programme sponsored by Pegasystems Worldwide) Tj
+/F1 9 Tf
+1 0 0 1 64 365 Tm
+(India Pvt. Ltd., in collaboration with SmartBridge.) Tj
+/F2 10.5 Tf
+1 0 0 1 50 345 Tm
+(PROJECTS) Tj
+ET
+0.75 w 50 341 m 562 341 l S
+BT
+/F2 9.5 Tf
+1 0 0 1 50 327 Tm
+(AquaRisk AI - Predictive Water Loss Timeline and Counterfactual Simulation Engine      Working Prototype) Tj
+/F1 8.8 Tf
+1 0 0 1 50 315 Tm
+(Domain: Artificial Intelligence, Internet of Things \(IoT\)) Tj
+/F1 9 Tf
+1 0 0 1 58 302 Tm
+(- Developed a working prototype for industrial water-leakage monitoring and water-loss detection using IoT.) Tj
+/F1 9 Tf
+1 0 0 1 58 290 Tm
+(- Designed monitoring workflows to identify potential leakage conditions, estimate water loss and assess severity.) Tj
+/F1 9 Tf
+1 0 0 1 58 278 Tm
+(- Incorporated predictive water-loss analysis and counterfactual simulation concepts for incident assessment.) Tj
+/F1 9 Tf
+1 0 0 1 58 266 Tm
+(- Designed alert and response workflows; intelligent valve and pump control are proposed capabilities.) Tj
+/F2 9.5 Tf
+1 0 0 1 50 247 Tm
+(Smart Classroom and Timetable Scheduler                                                   Developed and Deployed) Tj
+/F1 8.8 Tf
+1 0 0 1 50 235 Tm
+(Technologies: HTML, CSS, JavaScript  |  Deployment: Netlify) Tj
+/F1 9 Tf
+1 0 0 1 58 222 Tm
+(- Developed and deployed a web application for classroom allocation, faculty scheduling and timetable management.) Tj
+/F1 9 Tf
+1 0 0 1 58 210 Tm
+(- Implemented scheduling workflows with conflict detection to support classroom and faculty allocation.) Tj
+/F1 9 Tf
+1 0 0 1 58 198 Tm
+(- Included attendance tracking, notification workflows and report-generation features in the application.) Tj
+/F2 9.5 Tf
+1 0 0 1 50 179 Tm
+(SkillSwap AI - Student Skill Exchange Platform                                                 Designed / Planned) Tj
+/F1 8.8 Tf
+1 0 0 1 50 167 Tm
+(Proposed Stack: React, Spring Boot, MySQL, Python, Scikit-learn) Tj
+/F1 9 Tf
+1 0 0 1 58 154 Tm
+(- Designed a full-stack platform concept to connect students based on technical skills, expertise and interests.) Tj
+/F1 9 Tf
+1 0 0 1 58 142 Tm
+(- Planned React frontend, Spring Boot backend and MySQL database, with Python & Scikit-learn skill matching.) Tj
+/F1 9 Tf
+1 0 0 1 58 130 Tm
+(- Prepared the Software Requirements Specification \(SRS\), PlantUML architecture diagrams and database schema.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Length 2148 >>
+stream
+BT
+/F2 10.5 Tf
+1 0 0 1 50 745 Tm
+(EDUCATION) Tj
+ET
+0.75 w 50 741 m 562 741 l S
+BT
+/F2 9.5 Tf
+1 0 0 1 50 727 Tm
+(B.E. Computer Science and Engineering                                                                    2024 - 2028) Tj
+/F1 9 Tf
+1 0 0 1 50 714 Tm
+(V.S.B. Engineering College) Tj
+/F2 9 Tf
+1 0 0 1 50 702 Tm
+(CGPA: 7.6/10) Tj
+/F2 9.5 Tf
+1 0 0 1 50 682 Tm
+(Higher Secondary Certificate \(HSC\)                                                                                 2024) Tj
+/F1 9 Tf
+1 0 0 1 50 669 Tm
+(Kamala Subramaniam Matric Higher Secondary School) Tj
+/F1 9 Tf
+1 0 0 1 50 657 Tm
+(Percentage: 66%) Tj
+/F2 10.5 Tf
+1 0 0 1 50 635 Tm
+(HACKATHONS AND ACHIEVEMENTS) Tj
+ET
+0.75 w 50 631 m 562 631 l S
+BT
+/F1 9 Tf
+1 0 0 1 58 617 Tm
+(- Finalist - JARVIS 24-Hour Hackathon, KPR Institute of Engineering and Technology.) Tj
+/F1 9 Tf
+1 0 0 1 58 603 Tm
+(- Finalist - Rathinam Techno-Cultural Fest, Coimbatore; advanced to the final round.) Tj
+/F1 9 Tf
+1 0 0 1 58 589 Tm
+(- Participant - National Road Safety Hackathon, Sri Krishna College of Engineering and Technology.) Tj
+/F1 9 Tf
+1 0 0 1 58 575 Tm
+(- Participant - Web Design Competition, Saveetha Engineering College, Chennai.) Tj
+/F2 10.5 Tf
+1 0 0 1 50 553 Tm
+(CERTIFICATIONS) Tj
+ET
+0.75 w 50 549 m 562 549 l S
+BT
+/F1 9 Tf
+1 0 0 1 58 535 Tm
+(- Generative AI Certification - AWS.) Tj
+/F1 9 Tf
+1 0 0 1 58 521 Tm
+(- Cybersecurity Analyst Job Simulation - Tata, Forage.) Tj
+/F1 9 Tf
+1 0 0 1 58 507 Tm
+(- Google Gemini Course - Simplilearn.) Tj
+/F1 9 Tf
+1 0 0 1 58 493 Tm
+(- Generative AI Certificate of Participation - Unstop.) Tj
+/F2 10.5 Tf
+1 0 0 1 50 471 Tm
+(PROFESSIONAL STRENGTHS) Tj
+ET
+0.75 w 50 467 m 562 467 l S
+BT
+/F1 9 Tf
+1 0 0 1 58 453 Tm
+(- Analytical Problem-Solving) Tj
+/F1 9 Tf
+1 0 0 1 58 439 Tm
+(- Structured Thinking) Tj
+/F1 9 Tf
+1 0 0 1 58 425 Tm
+(- Ownership and Accountability) Tj
+/F1 9 Tf
+1 0 0 1 58 411 Tm
+(- Technical Communication) Tj
+/F1 9 Tf
+1 0 0 1 58 397 Tm
+(- Cross-Functional Collaboration) Tj
+/F1 9 Tf
+1 0 0 1 58 383 Tm
+(- Adaptability) Tj
+/F1 9 Tf
+1 0 0 1 58 369 Tm
+(- Continuous Learning) Tj
+/F1 9 Tf
+1 0 0 1 58 355 Tm
+(- Execution Under Deadlines) Tj
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000393 00000 n 
+0000000463 00000 n 
+0000000538 00000 n 
+0000005914 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8114
+%%EOF

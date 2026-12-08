@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#0E1117"/>
+  <rect x="32" y="32" width="1216" height="736" rx="20" fill="#141821" stroke="#262C3A" stroke-width="1.5"/>
+  <!-- Top Bar -->
+  <rect x="32" y="32" width="1216" height="64" rx="20" fill="#181D27"/>
+  <circle cx="72" cy="64" r="6" fill="#315CF5"/>
+  <text x="92" y="69" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="1">AQUARISK AI</text>
+  <text x="220" y="69" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="13">INDUSTRIAL PIPELINE TELEMETRY // PREDICTIVE ENGINE</text>
+  <rect x="1060" y="48" width="160" height="32" rx="16" fill="#315CF5" fill-opacity="0.18" stroke="#315CF5"/>
+  <text x="1086" y="69" fill="#9DB2FF" font-family="system-ui, sans-serif" font-size="12" font-weight="600">SENSORS ACTIVE</text>
+
+  <!-- Left Panel: Industrial Pipeline & Sensor Nodes -->
+  <rect x="64" y="124" width="700" height="360" rx="16" fill="#0E1117" stroke="#262C3A"/>
+  <text x="92" y="160" fill="#9DB2FF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">SMART PIPELINE NETWORK</text>
+  <!-- Grid lines -->
+  <path d="M92 220 H736 M92 300 H736 M92 380 H736" stroke="#1F2430" stroke-width="1"/>
+  <!-- Main Pipe -->
+  <path d="M110 260 H320 L380 340 H690" stroke="#2B3447" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 260 H320 L380 340 H690" stroke="#315CF5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Branch Pipe -->
+  <path d="M320 260 V190 H640" stroke="#2B3447" stroke-width="14" stroke-linecap="round"/>
+  <path d="M320 260 V190 H640" stroke="#5A7FFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <!-- Sensor Nodes -->
+  <circle cx="170" cy="260" r="14" fill="#141821" stroke="#315CF5" stroke-width="3"/>
+  <circle cx="170" cy="260" r="5" fill="#9DB2FF"/>
+  <circle cx="320" cy="260" r="14" fill="#141821" stroke="#315CF5" stroke-width="3"/>
+  <circle cx="320" cy="260" r="5" fill="#9DB2FF"/>
+  <circle cx="520" cy="340" r="18" fill="#315CF5" fill-opacity="0.22" stroke="#EF4444" stroke-width="3"/>
+  <circle cx="520" cy="340" r="6" fill="#EF4444"/>
+  <rect x="458" y="370" width="160" height="44" rx="10" fill="#1D161A" stroke="#EF4444" stroke-opacity="0.6"/>
+  <text x="476" y="397" fill="#FCA5A5" font-family="system-ui, sans-serif" font-size="12" font-weight="600">ANOMALY DETECTED</text>
+
+  <!-- Right Panel: Severity & Automated Response -->
+  <rect x="788" y="124" width="428" height="170" rx="16" fill="#0E1117" stroke="#262C3A"/>
+  <text x="816" y="160" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">COUNTERFACTUAL SIMULATION</text>
+  <rect x="816" y="182" width="372" height="14" rx="7" fill="#1F2430"/>
+  <rect x="816" y="182" width="268" height="14" rx="7" fill="#315CF5"/>
+  <rect x="816" y="214" width="372" height="14" rx="7" fill="#1F2430"/>
+  <rect x="816" y="214" width="142" height="14" rx="7" fill="#9DB2FF"/>
+  <text x="816" y="264" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Valve Isolation Scenario vs Baseline</text>
+
+  <rect x="788" y="314" width="428" height="170" rx="16" fill="#0E1117" stroke="#262C3A"/>
+  <text x="816" y="350" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">AUTOMATED EMERGENCY RESPONSE</text>
+  <rect x="816" y="374" width="176" height="82" rx="12" fill="#181D27" stroke="#262C3A"/>
+  <text x="836" y="408" fill="#9DB2FF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">STAGE 01</text>
+  <text x="836" y="432" fill="#F3F4F6" font-family="system-ui, sans-serif" font-size="13">Pressure Alert</text>
+  <rect x="1012" y="374" width="176" height="82" rx="12" fill="#315CF5" fill-opacity="0.16" stroke="#315CF5"/>
+  <text x="1032" y="408" fill="#9DB2FF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">STAGE 02</text>
+  <text x="1032" y="432" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="13">Dispatch &amp; Valve</text>
+
+  <!-- Bottom Panel: Predictive Water Loss Timeline -->
+  <rect x="64" y="508" width="1152" height="228" rx="16" fill="#0E1117" stroke="#262C3A"/>
+  <text x="92" y="544" fill="#9DB2FF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">PREDICTIVE WATER LOSS TIMELINE</text>
+  <path d="M92 680 C220 675, 320 640, 440 610 C560 580, 680 540, 820 555 C940 568, 1060 610, 1180 570" stroke="#315CF5" stroke-width="4" fill="none"/>
+  <path d="M92 695 C260 692, 420 680, 600 660 C780 640, 960 665, 1180 650" stroke="#9DB2FF" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+  <circle cx="820" cy="555" r="7" fill="#315CF5"/>
+</svg>

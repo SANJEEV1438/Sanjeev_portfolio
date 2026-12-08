@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SANJEEV S. — Personal Portfolio &amp; Creative Studio</title>
+    <meta
+      name="description"
+      content="Sanjeev S. — Engineer by thinking, creator by passion. Explore the Professional Software Portfolio and the Creative Studio."
+    />
+    <meta property="og:title" content="SANJEEV S. — Personal Portfolio & Creative Studio" />
+    <meta
+      property="og:description"
+      content="One personal brand. Two distinct identities: Software Engineering & Creative Visual Storytelling."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sanjeev_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-canvas text-charcoal antialiased selection:bg-electric selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
