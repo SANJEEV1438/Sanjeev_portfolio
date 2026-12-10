@@ -1,52 +1,199 @@
-# SANJEEV S. — Dual-Identity Personal Portfolio & Creative Studio
+# SANJEEV S. | Personal Portfolio & Creative Studio
 
-A modern, responsive personal portfolio built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, **Framer Motion**, **GSAP**, and **Lenis**.
+\<p align="center">
+&#x20; \<strong>ENGINEER BY THINKING. CREATOR BY PASSION.\</strong>
+\</p>
 
-The site is designed around **one personal brand (`SANJEEV S.`) with two completely separate portfolio experiences**:
+\<p align="center">   A dual-identity personal portfolio showcasing software engineering, technical projects, creative media, and visual storytelling. \</p>
 
-- **Professional Portfolio (`/professional`)** — Software engineering, full-stack projects, technical skills, education, campus leadership timeline, certifications, and resume download.
-- **Creative Studio (`/creative`)** — Video editing showreel, YouTube Videos & Shorts portfolio, YouTube thumbnail gallery, creative tools, and collaboration contact.
+\<p align="center">   \<a href="[https://sanjeev-portfolio-omega-topaz.vercel.app](https://sanjeev-portfolio-omega-topaz.vercel.app)">Live Portfolio\</a> •   \<a href="[https://sanjeev-portfolio-omega-topaz.vercel.app/professional](https://sanjeev-portfolio-omega-topaz.vercel.app/professional)">Professional\</a> •   \<a href="[https://sanjeev-portfolio-omega-topaz.vercel.app/creative](https://sanjeev-portfolio-omega-topaz.vercel.app/creative)">Creative Studio\</a> \</p>
 
-**Live Production URL:** https://sanjeev-portfolio-omega-topaz.vercel.app
+---
+
+## Overview
+
+**SANJEEV S.** is a modern, responsive personal portfolio built around one personal identity and two distinct professional experiences.
+
+Instead of combining everything into a conventional portfolio, the website separates engineering expertise from creative capabilities through two dedicated environments.
+
+| Professional Portfolio  | Creative Studio         |
+| ----------------------- | ----------------------- |
+| Software Engineering    | Video Editing           |
+| Full-Stack Development  | Cinematography          |
+| Technical Projects      | Creative Showreel       |
+| Skills & Certifications | YouTube Videos & Shorts |
+| Education & Leadership  | Creative Tools & Media  |
+
+The platform provides visitors with a clear way to explore technical achievements, creative work, and professional opportunities.
+
+**Live Production:** [sanjeev-portfolio-omega-topaz.vercel.app](https://sanjeev-portfolio-omega-topaz.vercel.app)
+
+---
+
+## Experience Architecture
+
+### 01. Main Landing Page — `/`
+
+The central entry point introduces the personal brand through:
+
+**SANJEEV S.**
+
+*ENGINEER BY THINKING. CREATOR BY PASSION.*
+
+Features:
+
+- Minimal, editorial-style landing experience.
+- Two dedicated navigation cards.
+- Separate entry points for Professional and Creative Studio.
+- Persistent navigation between both experiences.
+- Consistent personal branding across the website.
+
+### 02. Professional Portfolio — `/professional`
+
+\<em>Building solutions through engineering and technology.\</em>
+
+A dedicated environment highlighting software development capabilities, technical knowledge, projects, and professional achievements.
+
+**Hero & Professional Identity**
+
+- NOT JUST ANOTHER DEVELOPER.
+- Professional introduction and identity statement.
+- GitHub and LinkedIn integration.
+- Direct resume download.
+
+**Technical Projects & Case Studies**
+
+| Project                               | Description                                                       |
+| ------------------------------------- | ----------------------------------------------------------------- |
+| AquaRisk AI                           | Predictive Water Loss Timeline & Counterfactual Simulation Engine |
+| VOLT                                  | Cross-Platform Internet Download Manager Concept                  |
+| VoxResolve AI                         | Multilingual Complaint Classification Platform                    |
+| Smart Classroom & Timetable Scheduler | Academic Allocation & Attendance System                           |
+
+Each project includes a dedicated case-study route:
+
+`/professional/projects/:slug`
+
+**Experience & Leadership**
+
+- Vertical campus leadership timeline.
+- Digital Team Manager — V.S.B. Engineering College.
+- Hackathon Finalist experience.
+- Milestone-based professional presentation.
+
+**Technical Skills**
+
+- Languages: Java, Python, JavaScript, SQL
+- Frontend: React, TypeScript
+- Backend: Spring Boot
+- Database: PostgreSQL
+- Additional technical competencies and certifications.
+
+**Education & Certifications**
+
+- Academic background.
+- Professional certifications.
+- Technical learning achievements.
+
+### 03. Creative Studio — `/creative`
+
+\<em>Where technology meets creativity and visual storytelling.\</em>
+
+A dedicated creative environment showcasing video editing, media production, and digital design capabilities.
+
+**Creative Studio Showreel**
+
+- Infinite linear horizontal video marquee.
+- 18 YouTube videos and 8 YouTube Shorts.
+- Automatic YouTube thumbnail fetching.
+- 16:9 video cards and 9:16 Shorts cards.
+- Continuous right-to-left animation.
+- Pause-on-hover interaction.
+- Direct YouTube navigation.
+
+**My Creative Works**
+
+A dedicated video portfolio featuring:
+
+- All Videos filter.
+- YouTube Videos (18).
+- YouTube Shorts (8).
+- Thumbnail-based video gallery.
+- Popup YouTube embed playback.
+- Responsive card layout.
+
+**YouTube Thumbnail Gallery**
+
+- Dedicated thumbnail showcase.
+- Original 16:9 thumbnail presentation.
+- Category filtering.
+- Keyboard-accessible full-resolution Lightbox preview.
+
+**Creative Tools & Technologies**
+
+| Tool                | Creative Application                  |
+| ------------------- | ------------------------------------- |
+| Adobe Premiere Pro  | Professional Video Editing            |
+| Adobe After Effects | Motion Graphics & Visual Effects      |
+| CapCut              | Short-Form Video Editing              |
+| Canva               | Graphic Design & Visual Communication |
+| Flow AI             | AI-Assisted Creative Workflows        |
 
 ---
 
 ## Key Features
 
-### 1. Dual-Identity Architecture
-- **Main Landing (`/`)**: Establishes `SANJEEV S.` (`ENGINEER BY THINKING. CREATOR BY PASSION.`) with two dedicated entry cards (`PROFESSIONAL` and `CREATIVE STUDIO`) that keep engineering and creative media cleanly separated.
-- **Persistent Cross-Navigation**: Sticky editorial navbar with section anchors, instant return to `/`, and one-click switching between Professional Portfolio and Creative Studio.
+### Dual-Identity Experience
 
-### 2. Professional Portfolio (`/professional`)
-- **Hero Identity & Resume Download**: Features the `"NOT JUST ANOTHER DEVELOPER."` identity statement, GitHub/LinkedIn links, and a direct **Download Resume** button serving `/assets/Sanjeev-Sivalingam-Resume.pdf`.
-- **Technical Projects & Case Studies (`/professional/projects/:slug`)**:
-  - **01 — AquaRisk AI**: Predictive Water Loss Timeline & Counterfactual Simulation Engine
-  - **02 — VOLT**: Cross-Platform Internet Download Manager Concept
-  - **03 — VoxResolve AI**: Multilingual Complaint Classification Platform
-  - **04 — Smart Classroom & Timetable Scheduler**: Academic Allocation & Attendance System
-- **Vertical Campus Leadership & Experience Timeline**: Continuous vertical timeline with circular milestone markers, alternating desktop layout, and highlighted Leadership (`Digital Team Manager`, V.S.B. Engineering College) and Hackathon Finalist entries.
-- **Skills & Certifications**: Categorized technical stack (`Java`, `Python`, `JavaScript`, `React`, `TypeScript`, `Spring Boot`, `PostgreSQL`, `SQL`) and verified certifications.
+Two distinct portfolio environments under one unified personal brand.
 
-### 3. Creative Studio (`/creative`)
-- **Infinite Linear Showreel Marquee**: Continuous right-to-left CSS marquee (`@keyframes marquee-linear`) showcasing all 18 YouTube Videos (`16:9`) and 8 YouTube Shorts (`9:16`) with pause-on-hover, automatic YouTube thumbnail fetching (`maxresdefault.jpg` with `hqdefault.jpg` fallback), and direct YouTube links.
-- **My Creative Works (Video Editing Portfolio)**: Filterable showcase (`All`, `YouTube Videos (18)`, `YouTube Shorts (8)`) with popup YouTube embed playback.
-- **YouTube Thumbnails Gallery**: Uncropped `16:9` thumbnail showcase with category filtering and keyboard-navigable full-resolution Lightbox preview.
-- **Creative Tools**: Highlights `Adobe Premiere Pro`, `Adobe After Effects`, `CapCut`, `Canva`, and `Flow AI`.
+### Motion & Interaction
 
-### 4. Global UX, Theme & Contact
-- **Dark / Light Theme Switcher**: Sun/Moon toggle in the navbar with `localStorage` persistence (`sanjeev_theme`), OS `prefers-color-scheme` detection on first visit, and zero-flash initialization.
-- **Gmail Contact Integration**: Contact forms in both sections open Google Mail (`mail.google.com`) pre-addressed to `sanjeev.s3359@gmail.com` with the visitor's subject and message pre-filled.
-- **Motion & Accessibility**: Lenis smooth scrolling, Framer Motion page transitions & scroll reveals, desktop custom cursor, and `prefers-reduced-motion` support.
+- Framer Motion page transitions.
+- GSAP animations with ScrollTrigger.
+- Lenis smooth scrolling.
+- Scroll-based reveal animations.
+- Desktop custom cursor.
+
+### Theme Management
+
+- Dark and Light mode.
+- Persistent theme preferences.
+- OS theme detection on first visit.
+- LocalStorage persistence using `sanjeev_theme`.
+- Zero-flash theme initialization.
+
+### Contact & Communication
+
+- Contact forms in both portfolio environments.
+- Gmail integration.
+- Pre-addressed email composition.
+- Automatically populated subject and message.
+- Direct communication through `sanjeev.s3359@gmail.com`.
+
+### Accessibility & Responsiveness
+
+- Responsive desktop, tablet, and mobile layouts.
+- Keyboard-accessible gallery interactions.
+- Reduced-motion support.
+- Smooth navigation and transitions.
 
 ---
 
-## Tech Stack
+## Technology Stack
 
-- **Frontend:** React 18, TypeScript, React Router DOM
-- **Styling:** Tailwind CSS (CSS custom properties for Dark/Light theming)
-- **Animation:** Framer Motion, GSAP (`ScrollTrigger`), Lenis
-- **Icons:** Lucide React
-- **Build & Hosting:** Vite 6, Vercel (`vercel.json` SPA rewrites)
+The project is developed using a modern frontend ecosystem focused on performance, responsiveness, animation, and maintainability.
+
+| Category         | Technologies         |
+| ---------------- | -------------------- |
+| Frontend         | React 18, TypeScript |
+| Build Tool       | Vite 6               |
+| Styling          | Tailwind CSS         |
+| Routing          | React Router DOM     |
+| Animation        | Framer Motion, GSAP  |
+| Smooth Scrolling | Lenis                |
+| Icons            | Lucide React         |
+| Deployment       | Vercel               |
 
 ---
 
@@ -54,21 +201,39 @@ The site is designed around **one personal brand (`SANJEEV S.`) with two complet
 
 ```text
 sanjeev-portfolio/
+│
 ├── public/
 │   ├── assets/
 │   │   └── Sanjeev-Sivalingam-Resume.pdf
+│   │
 │   ├── images/
-│   │   ├── projects/          # Bespoke 16:10 project UI visuals
-│   │   └── thumbnails/        # YouTube thumbnail exports
-│   └── placeholders/          # Editorial SVG placeholders
+│   │   ├── projects/
+│   │   └── thumbnails/
+│   │
+│   └── placeholders/
+│
 ├── src/
 │   ├── components/
-│   │   ├── common/            # Navbar, Footer, Lightbox, ContactForm, Reveal, Theme/Cursor
-│   │   ├── creative/          # ShowreelMarquee, YouTubePortfolioSection, YouTubeEmbedModal
-│   │   └── professional/      # HeroIdentityStatement
+│   │   ├── common/
+│   │   │   ├── Navbar
+│   │   │   ├── Footer
+│   │   │   ├── Lightbox
+│   │   │   ├── ContactForm
+│   │   │   ├── Reveal
+│   │   │   └── Theme/Cursor
+│   │   │
+│   │   ├── creative/
+│   │   │   ├── ShowreelMarquee
+│   │   │   ├── YouTubePortfolioSection
+│   │   │   └── YouTubeEmbedModal
+│   │   │
+│   │   └── professional/
+│   │       └── HeroIdentityStatement
+│   │
 │   ├── context/
-│   │   └── ThemeContext.tsx   # Dark/Light theme state & persistence
-│   ├── data/                  # Central typed content configuration
+│   │   └── ThemeContext.tsx
+│   │
+│   ├── data/
 │   │   ├── socialLinks.ts
 │   │   ├── professionalProjects.ts
 │   │   ├── skills.ts
@@ -76,16 +241,20 @@ sanjeev-portfolio/
 │   │   ├── creativeVideos.ts
 │   │   ├── thumbnails.ts
 │   │   └── youtubePortfolio.ts
+│   │
 │   ├── hooks/
 │   │   └── usePageMeta.ts
+│   │
 │   ├── pages/
 │   │   ├── LandingPage.tsx
 │   │   ├── ProfessionalPage.tsx
 │   │   ├── ProjectDetailPage.tsx
 │   │   └── CreativeStudioPage.tsx
+│   │
 │   ├── App.tsx
 │   ├── index.css
 │   └── main.tsx
+│
 ├── index.html
 ├── tailwind.config.js
 ├── vercel.json
@@ -94,14 +263,43 @@ sanjeev-portfolio/
 
 ---
 
-## Local Development
+## Getting Started
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone <YOUR_REPOSITORY_URL>
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd sanjeev-portfolio
+```
+
+### 3. Install Dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start Development Server
+
+```bash
 npm run dev
 ```
 
-Build for production:
+The application will be available at the local development URL provided by Vite.
+
+### 5. Build for Production
 
 ```bash
 npm run build
@@ -109,14 +307,74 @@ npm run build
 
 ---
 
-## Content Configuration
+## Content Management
 
-All portfolio links, projects, skills, timelines, and media items are managed in `src/data/`:
-- `src/data/socialLinks.ts` — Identity details, resume PDF path, email, GitHub, and LinkedIn URLs
-- `src/data/professionalProjects.ts` — Technical projects and case studies
-- `src/data/youtubePortfolio.ts` — 18 YouTube Videos and 8 YouTube Shorts URLs
-- `src/data/thumbnails.ts` — YouTube thumbnail showcase items
+Portfolio content is maintained through centralized TypeScript configuration files inside `src/data/`.
+
+| File                      | Purpose                                               |
+| ------------------------- | ----------------------------------------------------- |
+| `socialLinks.ts`          | Personal identity, resume, email, GitHub and LinkedIn |
+| `professionalProjects.ts` | Technical projects and case studies                   |
+| `skills.ts`               | Technical skills and competencies                     |
+| `experience.ts`           | Leadership and experience timeline                    |
+| `creativeVideos.ts`       | Creative showreel video configuration                 |
+| `youtubePortfolio.ts`     | 18 YouTube Videos and 8 YouTube Shorts                |
+| `thumbnails.ts`           | YouTube thumbnail gallery configuration               |
+
+This structure makes it easier to maintain and update portfolio content without modifying the main page components.
 
 ---
 
-**SANJEEV S.** — *Engineering, Creativity & Visual Storytelling.*
+## Deployment
+
+The portfolio is deployed using **Vercel**.
+
+**Production URL:**
+[https://sanjeev-portfolio-omega-topaz.vercel.app](https://sanjeev-portfolio-omega-topaz.vercel.app)
+
+Deployment configuration includes:
+
+- Vite production build.
+- Vercel hosting.
+- SPA route rewrites through `vercel.json`.
+- Dedicated routes for both portfolio experiences.
+- Direct project case-study navigation.
+
+---
+
+## Design Philosophy
+
+The portfolio is built around three core principles:
+
+**01 — Identity**
+
+One personal brand with two distinct professional dimensions.
+
+**02 — Experience**
+
+A clean, interactive, motion-driven interface that makes exploration engaging.
+
+**03 — Storytelling**
+
+Presenting engineering achievements and creative work through dedicated visual experiences rather than a conventional list of information.
+
+---
+
+## Connect
+
+**SANJEEV S.**
+
+*Engineering, Creativity & Visual Storytelling.*
+
+- Portfolio: [Visit Website](https://sanjeev-portfolio-omega-topaz.vercel.app)
+- Email: [sanjeev.s3359@gmail.com](mailto\:sanjeev.s3359@gmail.com)
+- GitHub: Available through the portfolio's existing social links.
+- LinkedIn: Available through the portfolio's existing social links.
+
+---
+
+\<p align="center">
+&#x20; \<strong>ENGINEER BY THINKING. CREATOR BY PASSION.\</strong>
+&#x20; \<br/>
+&#x20; Building with logic. Creating with imagination.
+\</p>
